@@ -1,6 +1,23 @@
-# phisguard
+# PhisGuard
 
-An app
+PhisGuard is a mobile application built with Flutter, designed to protect users from phishing attacks by scanning URLs to determine their safety.
+
+## Features
+
+- **URL Scanning:** Scan any URL to check for potential threats.
+- **Real-time Results:** Get immediate feedback on whether a URL is safe or malicious.
+- **Onboarding:** A simple and intuitive onboarding process to get you started.
+- **Detailed Reports:** View detailed information about scanned URLs.
+
+## Screenshots
+
+| Splash Screen | Onboarding | Home Screen |
+|:---:|:---:|:---:|
+|  |  |  |
+
+| Scanning | Safe URL | Malicious URL |
+|:---:|:---:|:---:|
+|  |  |  |
 
 ## Getting Started
 
